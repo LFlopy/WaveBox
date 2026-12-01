@@ -49,6 +49,10 @@ docker compose up -d --build
 
 Open the application at [http://127.0.0.1:5173](http://127.0.0.1:5173).
 
+On Windows, run `start-wavebox.cmd` (or double-click it) to start all services,
+wait for the frontend, and open the web panel automatically in the default
+browser.
+
 ## Service addresses
 
 | Service | Address |
